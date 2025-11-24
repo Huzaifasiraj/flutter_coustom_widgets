@@ -1,0 +1,4 @@
+enum AccountType {
+  googleSign,
+  email,
+}
